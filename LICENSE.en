@@ -1,124 +1,210 @@
-Aelir Personal Non-Commercial License v1.0 (APNCL-1.0)
+# Aelir License, AL-2.6
+# Aelir 许可证 v2.6
 
-Copyright (c) 2026 Aelir. All rights reserved.
+Copyright (c) 2026 The Aelir Project Team. All rights reserved.
+版权所有 (c) 2026 Aelir项目组。保留所有权利。
 
-NOTE: This English text is a courtesy translation for readability only.
-The Chinese version in the file `LICENSE` is the authoritative one and
-governs in case of any discrepancy or dispute.
+> **Note:** This English translation is provided for convenience only. The Chinese version prevails and is the binding text; this English version is non-binding.
+> 本许可以中文版本为准，英文版本仅为阅读便利，不具约束力。
 
-This license covers all source code, assembly sources, scripts, documentation
-and bundled resources of the Aelir project (the "Software"). You receive the
-rights below only if you comply with every condition of this license.
-Otherwise you have no license.
+This License applies to all source code, assembly source files, scripts, documentation, and accompanying resources of the Aelir project (the "Software"). You are granted the rights below only on condition that you comply with all terms of this License; where you do not satisfy the conditions, no license is granted.
 
-1. DEFINITIONS
+────────────────────────────────────────
+## 1. Definitions
+────────────────────────────────────────
 
-1.1 "Personal Non-Commercial" means use by a natural person for study,
-    research, teaching, evaluation, personal projects or non-profit purposes,
-    without earning any income, directly or indirectly, and not for the
-    productive or business operation of any organization (company, government
-    body, or non-profit institution).
+1. "Individual" means a natural person.
 
-1.2 "Commercial" means use by any person or entity (including sole traders,
-    teams, companies, government bodies and non-profit institutions) for
-    production or business operations, internal business systems, paid
-    products or services, outsourced delivery, paid services built on the
-    Software, or any distribution aimed at economic benefit. The only test is
-    whether the use is for economic benefit.
+2. "Organization" means a legal person, an unincorporated organization, or any other group acting for business or profit-making purposes, including but not limited to companies, individual businesses, partnerships, government agencies, public institutions, foundations, and non-profit institutions.
+   Several natural persons collaborating on a temporary basis for study, research, creation, teaching, or personal non-profit purposes are not regarded as an Organization (e.g., course groups, graduation-project groups, open-source interest groups); each member is treated as an "Individual" under this License. However, where such collaborative work is used for commercial purposes, it is judged by actual use: open source is handled under Clause 3(b) as personal open-source commercial use; closed source requires a commercial license under Clause 5.
+   A group that has not been registered as any entity but conducts business or continuously makes a profit under a joint name (e.g., an unregistered studio, a partnership development team) is regarded as an Organization.
 
-1.3 "Modified Version" means any copy, modification, translation, compilation,
-    recombination or other derivative of the Software in whole or in part.
+3. "Commercial use" means using the Software, directly or indirectly, for production and operations, internal business systems, paid products and services, outsourced delivery, paid services based on the Software, or any use aimed at economic gain. The criterion is whether it is aimed at obtaining economic benefit, regardless of whether profit is actually realized.
 
-1.4 "Distribute" means making the Software or a Modified Version available to
-    a third party in any medium: source, binaries, packages, mirrors, public
-    hosting, or as a hosted service.
+4. "Non-commercial use" means use for study, research, teaching, evaluation, or personal non-profit purposes, without falling under any circumstance in Clause 3.
 
-2. PERSONAL NON-COMMERCIAL GRANT (FREE OF CHARGE)
+5. "Closed source" means not making the source code of derivative works, products, or services available to the public, including but not limited to distributing only binaries or installers, providing a hosted service without releasing the server-side core code, or using any technical or contractual means to prevent others from obtaining the corresponding source code.
 
-Subject to Section 1.1, you are granted, free of charge, the rights to use,
-copy, modify and distribute the Software and Modified Versions, provided that:
+6. "Open source" means making the full source code of the derivative works, products, or services publicly available and accessible, and that source code continues to be governed by this License.
 
-  (a) every copy and every substantial portion of the Software retains this
-      complete license text and the copyright notice above — an MIT-style
-      requirement: the notice may not be removed, hidden, or relegated to an
-      "about" page;
+7. "Derivative work" means any reproduction, modification, translation, compilation, reassembly, embedding, or other derivative result of all or part of the Software; where a service is provided based on the Software, the service's server-side core code is regarded as a derivative work.
 
-  (b) when distributing a Modified Version you state prominently that it is
-      "based on Aelir, not an official Aelir version" and describe what was
-      changed and when;
+8. "Distribution" means providing the Software or derivative works to third parties by any medium, including source code, binaries, installers, images, public availability over a network, or providing it as a hosted service.
 
-  (c) a Modified Version must not use the names "Aelir", "aelir", or any
-      confusingly similar name, mark, emblem, package name, repository name,
-      domain or application name;
+9. "Non-commercial exceptions": The following are not regarded as commercial use:
+   (a) lawfully obtained scholarships, grants, competition prizes, or honorary titles, as well as research funding for which the Software or its derivatives are not the deliverable;
+   (b) use for public welfare, charity, humanitarian relief, or other non-profit purposes, where the Software or its derivatives are not a charged offering;
+   (c) donations, tips, or sponsorships received by an individual, provided the donation / tip / sponsorship is not consideration for obtaining the Software or derivatives and the Software has not been commodified in any form.
 
-  (d) a Modified Version must not use the `.ael` file extension; use your own
-      extension instead;
+10. "Exclusion of exceptions": Any of the following may not invoke the exception in Clause 9 and is treated as commercial use:
+   (a) foundations, public welfare funds, charitable organizations, or other non-profit entities established, funded, controlled, or actually influenced by a private enterprise (including its parent, subsidiary, or affiliated companies);
+   (b) non-profit entities having equity affiliation, cross-appointment of personnel, shared branding, or financial dealings with any for-profit entity;
+   (c) entities registered as non-profit but whose activities materially serve the commercial interests of the founder or an affiliate (e.g., brand promotion, user acquisition, data collection, technology reserve).
 
-  (e) you must not remove, obscure or weaken this license or the copyright
-      notice.
+11. "Substance over form" (general anti-evasion clause): Any determination of an entity's identity, the nature of its use, or the category of license under this License is made on a substance-over-form basis; registration form, nominal identity, or contractual arrangement cannot be used to evade. Where the Software is held, used, or distributed under an individual's name or a collaboration group's name, but is in fact funded, resourced, and operated for profit by an Organization, or mainly serves an Organization's business activities, it is treated as an Organization's commercial use and requires a commercial license under Clause 5. The exclusion rules in Clause 10 apply this principle as well.
 
-Clauses (c) and (d) bind only Modified Versions that are distributed. Local
-private use, experiments and refactoring are unrestricted, and the official
-Aelir repository and original releases naturally keep the Aelir name and the
-`.ael` extension.
+────────────────────────────────────────
+## 2. Quick-reference table
+────────────────────────────────────────
 
-3. COMMERCIAL LICENSE (PAID)
+| Party | Use | Free? | "Powered by Aelir" attribution required? |
+|---|---|---|---|
+| Individual | Non-commercial (incl. Clause 1.9 exceptions) | Free | Recommended, not mandatory |
+| Individual | Commercial + open source | Free (subject to all Clause 3 conditions) | Mandatory (Clause 4.4) |
+| Individual | Commercial + closed source | Commercial license required (Clause 5) | Mandatory (Clause 4.4); white-label requires separate written authorization |
+| Collaboration group (non-operating: graduation / interest / study) | Judged by each member's "Individual" status | Depends on use | Non-operating: recommended; commercial forms: mandatory |
+| Organization (incl. unregistered groups operating or profiting externally) | Commercial (open or closed source) | Commercial license required (Clause 5) | Mandatory (Clause 4.4); white-label requires separate written authorization |
+| Organization | Public-school teaching / genuine charity | Free (subject to Clauses 1.9, 5.4) | Recommended, not mandatory |
+| Individual or group in name, actually operated for profit by an Organization | Any use | Treated as Organization commercial use (Clause 1.11) | Mandatory (Clause 4.4) |
+| Anyone | Naming and branding of derivatives | Must not use "Aelir", "ael", or any variant (Clause 4.2) | — |
 
-Any Commercial use requires a prior written commercial license and payment of
-the license fee. Until you obtain one, Commercial use is not permitted. The
-commercial license follows its written terms; by default it grants use within
-the agreed scope, keeps the code CLOSED-SOURCE, prohibits redistribution of
-source code, and prohibits sublicensing. Scope, term and fees: see Appendix A.
+────────────────────────────────────────
+## 3. Personal License (Free)
+────────────────────────────────────────
 
-4. TRADEMARKS AND NAMES
+A natural person falling under either of the following is granted the free right to use, copy, modify, and distribute the Software and derivative works:
 
-No trademark, trade name or mark rights are granted. The Aelir name and marks
-identify official releases only. You must not suggest that your Modified
-Version, product or service is endorsed, certified or sponsored by the author.
+- **(a) Personal non-commercial**: a use meeting the definition in Clause 1.4, or a non-commercial exception under Clause 1.9 that is not excluded by Clause 10; or
+- **(b) Personal open-source commercial**: a commercial use under Clause 1.3, but all derivative works, products, or services must be open source — the corresponding source code must be provided publicly and accessibly and continue under this License. For services built on the Software, the server-side core code is a derivative work and must be open-sourced to the same extent; any circumvention of the open-source obligation is treated as closed-source commercial use.
 
-5. TERMINATION
+Under either case, you must comply with:
 
-Any breach of this license terminates your rights automatically, without
-notice. On termination you must stop using and distributing the Software and
-destroy all copies. Rights of third parties who lawfully obtained copies
-under this license are not terminated or narrowed by your breach.
+a) All copies and substantial portions of the Software must retain the full text of this License and the copyright notice. The notice must not be removed, hidden, or placed only in an About page.
 
-6. NO WARRANTY
+b) When distributing derivative works, you must state prominently: "This software is modified based on Aelir and is not an official Aelir version," together with the modifications, the modification date, and the version it is based on.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE ENTIRE RISK
-OF USING THE SOFTWARE IS WITH YOU.
+c) Derivative works must not use "Aelir", "ael", or any variant as a name, identifier, package name, repository name, domain name, application name, or file extension (see Clause 4).
 
-7. LIMITATION OF LIABILITY
+d) You must not remove, obscure, or weaken this License or the copyright notice.
 
-IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT (INCLUDING
-NEGLIGENCE) OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+e) Fulfill the mandatory "Powered by Aelir" attribution under Clause 4.4 (where applicable).
 
-8. GENERAL
+Note: Item (c) binds only derivative works distributed externally. Local personal use, experimentation, and modification may be named freely; the official Aelir repository and the original version continue to use the Aelir name and the `.ael` extension.
 
-8.1 This license does not exclude or limit rights you hold under mandatory law
-    that cannot be waived by contract.
-8.2 The Chinese version prevails; this English text is informational only.
-8.3 Version 1.0, published 2026-11-27. Later versions may be published; you
-    may continue under the version you received, or opt into a later one.
-8.4 All rights not expressly granted are reserved by the author.
+────────────────────────────────────────
+## 4. Trademarks, Names, and Mandatory Attribution
+────────────────────────────────────────
 
-APPENDIX A — COMMERCIAL LICENSE HEAD TERMS (separate written agreement)
+1. This License does not grant any trademark, trade-name, or identifier right. The Aelir name and identifiers are used solely to identify the official version.
 
-  A1 Licensee entity and scope: seats or deployments, product lines.
-  A2 Term and renewal.
-  A3 Closed-source obligation: no publishing, no source redistribution;
-     deliverables limited to binaries or hosted services.
-  A4 Permitted modifications: internal modification and rebuilding allowed;
-     modified sources may not be provided to third parties.
-  A5 Trademark use: "Powered by Aelir" only as stated in the agreement and
-     with prior written consent.
-  A6 Fees, payment method, invoicing.
-  A7 Breach determination and wind-down period after termination.
-  A8 A commercial license does not automatically extend to Modified Versions
-     you publish; separate terms are required.
+2. No derivative work may use "Aelir", "ael", or any variant — including but not limited to case variations, spelling variants, homophones, pinyin, abbreviations, prefix/suffix combinations (e.g., Ael, AELIR, aelir-x, ael-clone) — as part of a product name, project name, package name, repository name, domain name, application name, file extension, or any identifier.
 
-Commercial licensing contact: chujingchen111@icloud.com
+3. You must not imply in any way that your derivative work, product, or service has received approval, certification, or official endorsement from the Aelir Project Team.
+
+4. **"Powered by Aelir" mandatory attribution**:
+   (a) **Trigger**: Where you release a product, installer, or image based on the Software or its derivatives, or provide a service externally using the Software as a core component, runtime, or server side (including hosted services, SaaS, commercial deployment), you must place the standard phrase prominently in: the installer's About page or splash screen, the product's About page or documentation home, or the deployed interface or website footer of the hosted service. Internal, unreleased forms are exempt.
+   (b) **Standard phrase**: The attribution must use the fixed phrase **Powered by Aelir**; its capitalization, spelling, word order, and spacing must not be altered. No rewrite may substitute it, including but not limited to "Aelir Inside", "Aelir-powered", "built with Aelir", "driven by Aelir", or other self-made variants. This standard phrase is the **authorized use** under the prohibitions of Clauses 2 and 3; truthful attribution under this Clause does not violate Clauses 2 and 3. Any additional expression beyond the literal phrase (e.g., "officially certified", "officially produced", "cooperated with the Aelir Project Team") remains subject to Clause 3.
+   (c) **Tiered application**: For personal non-commercial use (incl. Clause 1.9 cases), non-operating collaboration groups, public-school classroom teaching, and the organizational exemptions in Clause 5.4, attribution is **recommended** rather than mandatory. For all other externally released, service-providing, or commercial forms, attribution is **mandatory**; violation terminates the license under Clause 7.
+   (d) **White-label exemption**: The mandatory standard-phrase attribution may be exempted **only** through a written authorization separately signed with the Aelir Project Team ("white label"). Any license fee, subscription fee, or other fee paid does not itself confer the right to remove the attribution; where the written authorization does not expressly provide for white label, the attribution obligation remains in effect.
+   (e) **No tying**: This attribution obligation stands alone and is not conditioned on purchasing, bundling, or using any particular service, component, or paid item; the Aelir Project Team may not tie this attribution to any unrelated obligation.
+
+5. **Patents**: This License does not grant any patent right. Where the technology in the Software falls within the scope of any patent, the user must obtain the corresponding patent license independently.
+
+────────────────────────────────────────
+## 5. Commercial License (Paid)
+────────────────────────────────────────
+
+1. The following require prior written commercial authorization from the Aelir Project Team and payment of a license fee; without such authorization, you may not proceed:
+   - (a) any individual using the Software in closed source for commercial purposes;
+   - (b) any Organization using the Software commercially, whether open or closed source;
+   - (c) cases falling under the anti-evasion rule of Clause 1.11, i.e., use conducted under an individual or group name but actually operated for profit by an Organization.
+
+2. The commercial license is governed by the signed license agreement. The default terms are: use within the agreed scope, closed source (source code not made public), no redistribution of source code, no sublicensing, and fulfillment of the "Powered by Aelir" attribution under Clause 4.4. Scope, term, and fees are in Appendix A.
+
+3. Appendix A is only a reference framework for commercial licensing and constitutes no offer or commitment; the specific rights and obligations are governed by the written license agreement signed by both parties.
+
+4. Organizational exemptions: The following Organizations are exempt from the commercial license:
+   (a) non-profit use by public educational institutions in classroom teaching;
+   (b) lawful registered charitable organizations, non-profit use within their charitable purpose, excluding the cases in Clause 10 (foundations and other non-profit entities established, funded, controlled, or actually influenced by private enterprises do not enjoy this exemption).
+   However, such Organizations still require a commercial license for any operating activity using the Software.
+
+5. The Aelir Project Team will respond to a commercial license application within 15 business days; no response by the deadline is deemed a refusal. The response is in written form and service is deemed effected under Clause 8.
+
+────────────────────────────────────────
+## 6. Contribution Terms
+────────────────────────────────────────
+
+1. Submitting code, documentation, or other content to an official Aelir repository is deemed to grant the Aelir Project Team a permanent, worldwide, royalty-free license to use, modify, sublicense, and distribute the contribution under any license, including future versions of this License and commercial licenses.
+
+2. The contributor warrants that they hold lawful rights to the contribution or are fully authorized, and that the contribution does not infringe any third party's intellectual property or other lawful rights. The contributor is responsible for handling and bearing any third-party claim arising from the contribution, and the Aelir Project Team may seek recourse for losses suffered thereby.
+
+3. Without written consent of the Aelir Project Team, the contributor may not withdraw the above authorization.
+
+────────────────────────────────────────
+## 7. Termination
+────────────────────────────────────────
+
+1. Upon breach of any condition of this License (including but not limited to the mandatory attribution in Clause 4.4), the rights granted to you terminate automatically without further notice; after termination you must immediately cease use and distribution and destroy all copies, except where the cure mechanism in Clause 2 applies.
+
+2. Cure: If you correct all breaches within 30 days after receiving written notice of breach from the Aelir Project Team, the license may be restored upon written confirmation from the Team. The same breach may be cured only once.
+
+3. A third party that lawfully obtained a copy under this License is not affected by your breach; its license is not terminated or curtailed.
+
+────────────────────────────────────────
+## 8. Notice and Service
+────────────────────────────────────────
+
+1. All notices under this License (including breach notices and cure confirmations under Clause 7) must be in writing.
+
+2. A notice may be served in any of the following ways, with the service date as follows:
+   (a) Personal delivery: served at the recipient's domicile, habitual residence, or place of business; the date of signature is the service date. If signature is refused, the date of leaving the notice at that place is the service date.
+   (b) Postal / courier: sent by mail, express, or commercial courier to the recipient's domicile, habitual residence, or place of business; the fifth day after posting is the service date, even if not actually delivered or returned.
+   (c) Email: sent to the email address publicly disclosed by the recipient (including the contact email stated in a distributed derivative work, the email on its business website, or the email on its GitHub / Gitee open-source account); the date the email enters that mailbox system is the service date.
+   (d) Platform notice: an Issue created in the recipient's public open-source platform repository (e.g., GitHub Issue, Gitee Issue) @-mentioning their public account; the date the Issue is created is the service date.
+
+3. Service-tier rules:
+   (a) For commercial entities and Organizations (including those treated as Organizations under Clause 1.11): all methods in Clause 2 apply; deemed service (Clause 2(b) and Clause 5 public notice) has full effect.
+   (b) For non-compensated, non-commercial individual users and collaboration groups: an actually reachable notice method is the prerequisite — priority is given to email under Clause 2(c) or platform notice under 2(d), with a reasonable time to receive (at least 15 days). Deemed service applies only when the foregoing methods cannot reach the recipient, or after 60 days with no response. For such parties, deemed service only starts the cure period under Clause 2 and may not alone be the sole basis for terminating the license or destroying copies.
+
+4. The recipient must update their domicile, place of business, or disclosed contact information in a timely manner; failure to update causing non-receipt does not affect the service-date determination under this Clause, except as otherwise provided in Clause 3(b).
+
+5. Where no service channel can be determined under Clauses 2 and 3, the Aelir Project Team may announce the notice through its official channels (including the official repository announcement page); the announcement is deemed served after 30 days, or after 60 days for the parties listed in Clause 3(b).
+
+6. The 30-day cure period in Clause 7(2) runs from the service date determined under this Clause.
+
+────────────────────────────────────────
+## 9. Disclaimer of Warranty
+────────────────────────────────────────
+
+The Software is provided "as is", without any express or implied warranty, including but not limited to merchantability, fitness for a particular purpose, title, or non-infringement. You bear all risks of using the Software.
+
+────────────────────────────────────────
+## 10. Limitation of Liability
+────────────────────────────────────────
+
+In no event shall the Aelir Project Team or the copyright holder be liable for any claim, damage, or other liability arising from the Software or its use or other transactions, whether in contract, tort (including negligence), or otherwise.
+
+────────────────────────────────────────
+## 11. General Terms
+────────────────────────────────────────
+
+1. This License does not exclude or restrict any mandatory law rights you cannot waive by contract. If any term of this License is held invalid, the remaining terms remain in effect.
+
+2. This License is governed by the laws of the People's Republic of China. Any dispute arising from or relating to this License shall be settled by friendly negotiation first; failing that, either party may bring suit before the competent people's court in Tianjin (the principal place of business of the Aelir Project Team).
+
+3. The Chinese version prevails; the English version is for reading convenience only and is non-binding.
+
+4. This is version 2.6, released 2026-11-27. The Aelir Project Team may release later versions; you are bound by the version in effect when you obtained the Software; a later version applies only when expressly permitted by the Aelir Project Team.
+
+5. Rights not expressly granted by this License (including but not limited to patent and trademark rights, except as specifically addressed in Clause 4.4) are reserved by the Aelir Project Team.
+
+────────────────────────────────────────
+## Appendix A: Commercial License Points (separate written agreement)
+────────────────────────────────────────
+
+- A1 Licensing subject and scope: contracting party, seats or deployment count, applicable product lines.
+- A2 Term and renewal.
+- A3 Closed-source obligation: no disclosure or redistribution of source code; deliverables limited to binaries, executables, or hosted services.
+- A4 Permitted modifications: internal modification and recompilation generally allowed; modified source code may not be provided externally.
+- A5 Attribution and white label: commercial licenses still default to the "Powered by Aelir" attribution under Clause 4.4; removing the attribution (white label) must be expressly agreed in the license agreement and charged separately; absent such agreement, the attribution obligation remains.
+- A6 Fees, settlement, and invoicing.
+- A7 Breach determination and post-termination transition.
+- A8 A commercial license does not automatically extend to derivative works upon release; separate agreement is required.
+
+────────────────────────────────────────
+
+**Commercial licensing contact**: chujingchen111@icloud.com
+
+**Copyright notice**
+Copyright (c) 2026 The Aelir Project Team. All rights reserved.
+This project and all its source code, documentation, and resources are developed and maintained by the Aelir Project Team. The "Aelir" name, identifiers, and related rights belong to the Aelir Project Team. Any use must comply with all terms of this License (AL-2.6).
