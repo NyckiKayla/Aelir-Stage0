@@ -1,0 +1,15 @@
+# 全局结构体数组 + 字段读写
+isa Pt:
+    ino x
+    ino y
+
+isa Pt pts[4]
+
+ino main():
+    pts[0].x = 1
+    pts[0].y = 2
+    pts[1].x = 3
+    pts[1].y = 4
+    bal(pts[0].x + pts[1].y)
+    bal(pts[1].x * pts[0].y)
+    buy 0

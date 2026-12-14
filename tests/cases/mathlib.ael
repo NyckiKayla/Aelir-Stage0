@@ -1,0 +1,10 @@
+# uti 文本包含：s0/lib/math.ael 走的是同一套 include
+uti "lib/math.ael"
+
+ino main():
+    bal(abs(-9))
+    bal(max(4, 11))
+    bal(dcm(48, 18))
+    bal(rad(144))
+    bal(pri(97))
+    buy 0

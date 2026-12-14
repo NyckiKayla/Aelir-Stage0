@@ -1,0 +1,9 @@
+# 递归调用
+ino fact(ino n):
+    uma n <= 1:
+        buy 1
+    buy n * fact(n - 1)
+
+ino main():
+    bal(fact(5))
+    buy 0

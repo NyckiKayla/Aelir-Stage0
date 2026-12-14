@@ -1,0 +1,15 @@
+isa po:
+    ino x
+    ino y
+
+isa po ps[3]
+
+ino main():
+    isa po q
+    q.x = 3
+    q.y = 4
+    ps[1].x = 10
+    ps[1].y = 20
+    bal(q.x + q.y)
+    bal(ps[1].x + ps[1].y)
+    buy 0

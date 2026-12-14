@@ -1,0 +1,7 @@
+# stage0 形参上限 6 个：正好踩满
+ino sum6(ino a, ino b, ino c, ino d, ino e, ino f):
+    buy a + b + c + d + e + f
+
+ino main():
+    bal(sum6(1, 2, 3, 4, 5, 6))
+    buy 0

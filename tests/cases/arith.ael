@@ -1,0 +1,15 @@
+ino add(ino a, ino b):
+    buy a + b
+
+ino main():
+    ino x = 40
+    bal(add(x, 2))
+    bal(0 - 7)
+    bal(x * 3 - 15)
+    ino i = 0
+    ino s = 0
+    nge i < 5:
+        s = s + i
+        i = i + 1
+    bal(s)
+    buy 0

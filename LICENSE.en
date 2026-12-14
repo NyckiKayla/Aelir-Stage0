@@ -1,0 +1,124 @@
+Aelir Personal Non-Commercial License v1.0 (APNCL-1.0)
+
+Copyright (c) 2026 Aelir. All rights reserved.
+
+NOTE: This English text is a courtesy translation for readability only.
+The Chinese version in the file `LICENSE` is the authoritative one and
+governs in case of any discrepancy or dispute.
+
+This license covers all source code, assembly sources, scripts, documentation
+and bundled resources of the Aelir project (the "Software"). You receive the
+rights below only if you comply with every condition of this license.
+Otherwise you have no license.
+
+1. DEFINITIONS
+
+1.1 "Personal Non-Commercial" means use by a natural person for study,
+    research, teaching, evaluation, personal projects or non-profit purposes,
+    without earning any income, directly or indirectly, and not for the
+    productive or business operation of any organization (company, government
+    body, or non-profit institution).
+
+1.2 "Commercial" means use by any person or entity (including sole traders,
+    teams, companies, government bodies and non-profit institutions) for
+    production or business operations, internal business systems, paid
+    products or services, outsourced delivery, paid services built on the
+    Software, or any distribution aimed at economic benefit. The only test is
+    whether the use is for economic benefit.
+
+1.3 "Modified Version" means any copy, modification, translation, compilation,
+    recombination or other derivative of the Software in whole or in part.
+
+1.4 "Distribute" means making the Software or a Modified Version available to
+    a third party in any medium: source, binaries, packages, mirrors, public
+    hosting, or as a hosted service.
+
+2. PERSONAL NON-COMMERCIAL GRANT (FREE OF CHARGE)
+
+Subject to Section 1.1, you are granted, free of charge, the rights to use,
+copy, modify and distribute the Software and Modified Versions, provided that:
+
+  (a) every copy and every substantial portion of the Software retains this
+      complete license text and the copyright notice above — an MIT-style
+      requirement: the notice may not be removed, hidden, or relegated to an
+      "about" page;
+
+  (b) when distributing a Modified Version you state prominently that it is
+      "based on Aelir, not an official Aelir version" and describe what was
+      changed and when;
+
+  (c) a Modified Version must not use the names "Aelir", "aelir", or any
+      confusingly similar name, mark, emblem, package name, repository name,
+      domain or application name;
+
+  (d) a Modified Version must not use the `.ael` file extension; use your own
+      extension instead;
+
+  (e) you must not remove, obscure or weaken this license or the copyright
+      notice.
+
+Clauses (c) and (d) bind only Modified Versions that are distributed. Local
+private use, experiments and refactoring are unrestricted, and the official
+Aelir repository and original releases naturally keep the Aelir name and the
+`.ael` extension.
+
+3. COMMERCIAL LICENSE (PAID)
+
+Any Commercial use requires a prior written commercial license and payment of
+the license fee. Until you obtain one, Commercial use is not permitted. The
+commercial license follows its written terms; by default it grants use within
+the agreed scope, keeps the code CLOSED-SOURCE, prohibits redistribution of
+source code, and prohibits sublicensing. Scope, term and fees: see Appendix A.
+
+4. TRADEMARKS AND NAMES
+
+No trademark, trade name or mark rights are granted. The Aelir name and marks
+identify official releases only. You must not suggest that your Modified
+Version, product or service is endorsed, certified or sponsored by the author.
+
+5. TERMINATION
+
+Any breach of this license terminates your rights automatically, without
+notice. On termination you must stop using and distributing the Software and
+destroy all copies. Rights of third parties who lawfully obtained copies
+under this license are not terminated or narrowed by your breach.
+
+6. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE ENTIRE RISK
+OF USING THE SOFTWARE IS WITH YOU.
+
+7. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT (INCLUDING
+NEGLIGENCE) OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. GENERAL
+
+8.1 This license does not exclude or limit rights you hold under mandatory law
+    that cannot be waived by contract.
+8.2 The Chinese version prevails; this English text is informational only.
+8.3 Version 1.0, published 2026-11-27. Later versions may be published; you
+    may continue under the version you received, or opt into a later one.
+8.4 All rights not expressly granted are reserved by the author.
+
+APPENDIX A — COMMERCIAL LICENSE HEAD TERMS (separate written agreement)
+
+  A1 Licensee entity and scope: seats or deployments, product lines.
+  A2 Term and renewal.
+  A3 Closed-source obligation: no publishing, no source redistribution;
+     deliverables limited to binaries or hosted services.
+  A4 Permitted modifications: internal modification and rebuilding allowed;
+     modified sources may not be provided to third parties.
+  A5 Trademark use: "Powered by Aelir" only as stated in the agreement and
+     with prior written consent.
+  A6 Fees, payment method, invoicing.
+  A7 Breach determination and wind-down period after termination.
+  A8 A commercial license does not automatically extend to Modified Versions
+     you publish; separate terms are required.
+
+Commercial licensing contact: chujingchen111@icloud.com

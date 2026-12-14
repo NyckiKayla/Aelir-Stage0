@@ -1,0 +1,11 @@
+ino main():
+    nta a
+    nta b
+    nta c
+    a = guqula(3)
+    b = guqula(4)
+    c = hlukanisa(b, a)
+    fra(c)
+    bal(phendula(engeza(a, b)))
+    bal(fanisa(a, b))
+    buy 0

@@ -1,0 +1,86 @@
+# 整数数学小工具（纯 Aelir，三条链都能用）
+#
+#   uti "lib/math.ael"
+#
+#   abs(a)        绝对值（拉丁 absolutus 放开）
+#   min(a, b)     小的那个（拉丁 minimus）
+#   max(a, b)     大的那个（拉丁 maximus）
+#   mod(a, b)     余数，结果永远非负；b 是 0 给 0（拉丁 modulus）
+#   dcm(a, b)     最大公约数（拉丁 divisor communis maximus）
+#   pot(a, n)     a 的 n 次方（n < 0 给 0；溢出不管，用户自己看着办）
+#   rad(n)        整数平方根，向下取整（拉丁 radix 根）
+#   pri(n)        是不是质数 → 1 / 0（拉丁 primus）
+#
+# 这里的数都是 ino（32 位）；要更大的自己用 ude。
+
+ino abs(ino a):
+    uma a < 0:
+        buy 0 - a
+    buy a
+
+ino min(ino a, ino b):
+    uma a < b:
+        buy a
+    buy b
+
+ino max(ino a, ino b):
+    uma a > b:
+        buy a
+    buy b
+
+ino mod(ino a, ino b):
+    ino r
+    uma b == 0:
+        buy 0
+    r = a % b
+    uma r < 0:
+        r = r + abs(b)
+    buy r
+
+ino dcm(ino a, ino b):
+    ino x
+    ino y
+    ino t
+    x = abs(a)
+    y = abs(b)
+    nge y != 0:
+        t = x % y
+        x = y
+        y = t
+    buy x
+
+ino pot(ino a, ino n):
+    ino r
+    uma n < 0:
+        buy 0
+    r = 1
+    nge n > 0:
+        uma n % 2 == 1:
+            r = r * a
+        a = a * a
+        n = n / 2
+    buy r
+
+ino rad(ino n):
+    ino r
+    uma n <= 0:
+        buy 0
+    r = 1
+    nge (r + 1) * (r + 1) <= n:
+        r = r + 1
+    buy r
+
+ino pri(ino n):
+    ino i
+    uma n < 2:
+        buy 0
+    uma n % 2 == 0:
+        uma n == 2:
+            buy 1
+        buy 0
+    i = 3
+    nge i * i <= n:
+        uma n % i == 0:
+            buy 0
+        i = i + 2
+    buy 1

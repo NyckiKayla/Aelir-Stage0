@@ -1,0 +1,4 @@
+# S0 最小样例：cha 打印字符串（不带换行），buy 返回退出码
+ino main():
+    cha("Aelir stage0")
+    buy 0

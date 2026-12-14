@@ -1,0 +1,11 @@
+# uma / kun 双分支 + 整数比较
+ino main():
+    uma 1 == 1:
+        bal(11)
+    kun:
+        bal(99)
+    uma 3 > 5:
+        bal(88)
+    kun:
+        bal(22)
+    buy 0

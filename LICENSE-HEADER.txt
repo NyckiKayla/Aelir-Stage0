@@ -1,0 +1,68 @@
+Aelir 文件头声明模板（MIT 式：每个源文件顶部贴一段，比只在仓库根放 LICENSE 更硬）
+
+用法：把下面第一段复制到每个源文件最上面，注释符号按语言改。
+`SPDX-License-Identifier` 是给工具看的；自定义许可没有官方 SPDX 编号，
+按规范写成 LicenseRef 形式，扫依赖的机器也能认出来这是“非标准许可”。
+
+────────────────────────────────────────
+一、汇编 / Shell / Python（# 注释）
+────────────────────────────────────────
+
+# Copyright (c) 2026 Aelir. All rights reserved.
+# SPDX-License-Identifier: LicenseRef-Aelir-PNCL-1.0
+#
+# This file is part of Aelir and is licensed under the Aelir Personal
+# Non-Commercial License v1.0 (see the LICENSE file in the repository root).
+# Personal non-commercial use is free; any commercial use requires a paid
+# written license. Modified versions that are distributed must not use the
+# Aelir name or the .ael file extension, and must keep this notice.
+#
+# 本文件属于 Aelir，适用《Aelir 个人非商用许可 v1.0》（见仓库根 LICENSE）。
+# 个人非商用免费；任何商用须事先取得付费书面授权。对外分发的修改版不得
+# 使用 Aelir 名称与 .ael 扩展名，并须保留本声明。
+
+────────────────────────────────────────
+二、C / Objective-C（/* */ 注释）
+────────────────────────────────────────
+
+/*
+ * Copyright (c) 2026 Aelir. All rights reserved.
+ * SPDX-License-Identifier: LicenseRef-Aelir-PNCL-1.0
+ *
+ * Part of Aelir, licensed under the Aelir Personal Non-Commercial License
+ * v1.0 (LICENSE in the repository root). Personal non-commercial use is free;
+ * commercial use requires a paid written license. Distributed modified
+ * versions must not use the Aelir name or the .ael extension and must retain
+ * this notice.
+ */
+
+────────────────────────────────────────
+三、Markdown / 文档
+────────────────────────────────────────
+
+> Copyright (c) 2026 Aelir. All rights reserved.
+> SPDX-License-Identifier: LicenseRef-Aelir-PNCL-1.0
+> 适用《Aelir 个人非商用许可 v1.0》（见根目录 LICENSE）：个人非商用免费，
+> 商用须付费授权；对外分发的修改版不得使用 Aelir 名称与 .ael 后缀。
+
+────────────────────────────────────────
+四、包管理器的 license 字段（值照抄这一行）
+────────────────────────────────────────
+
+LicenseRef-Aelir-PNCL-1.0
+
+  package.json / 其他 JSON：  "license": "LicenseRef-Aelir-PNCL-1.0"
+  Cargo.toml（非标准值需声明为文件）：
+                              license-file = "LICENSE"
+  pyproject.toml：            license = { file = "LICENSE" }
+
+────────────────────────────────────────
+五、仓库根该有的三件东西
+────────────────────────────────────────
+
+  LICENSE        中文正文，具约束力（GitHub / Gitee 会自动识别成许可文件）
+  LICENSE.en     英文对译，仅供阅读，文件开头写明中文为准
+  LICENSE-HEADER 本文件，模板随意取用
+
+第三方资源不适用本许可：随包字体等按各自的许可证走（如 assets/fonts/OFL.txt），
+不要把它们并进 Aelir 的许可里，也别声称它们受 Aelir 许可约束。

@@ -1,0 +1,12 @@
+# nge 循环，两层嵌套：3×3 计数
+ino main():
+    ino i = 0
+    ino s = 0
+    nge i < 3:
+        ino j = 0
+        nge j < 3:
+            s = s + 1
+            j = j + 1
+        i = i + 1
+    bal(s)
+    buy 0

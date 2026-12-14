@@ -1,0 +1,8 @@
+# 整数除法向零截断、负数取余跟着被除数走
+ino main():
+    ino a = 7
+    ino b = 2
+    bal(a / b)
+    bal(0 - a / b)
+    bal(a % b)
+    buy 0
